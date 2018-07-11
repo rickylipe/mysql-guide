@@ -26,7 +26,7 @@ its own.
 | [05-JOINS.md](05-JOINS.md) | INNER, LEFT, RIGHT joins, multiple joins, self joins | 5.5+ |
 | [06-SUBQUERIES.md](06-SUBQUERIES.md) | Subqueries in WHERE, FROM, SELECT, correlated | 5.5+ |
 | [07-INDEXES.md](07-INDEXES.md) | What indexes are, when to use them, EXPLAIN | 5.5+ |
-| [10-VIEWS.md](10-VIEWS.md) | Creating and using views, when they help | 5.5+ |
+| [08-VIEWS.md](08-VIEWS.md) → [10-VIEWS.md](10-VIEWS.md) | Creating and using views, when they help | 5.5+ |
 | [EXAMPLES.md](EXAMPLES.md) | Real-world queries combining everything | 5.5+ |
 
 ## Version History
